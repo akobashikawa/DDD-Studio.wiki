@@ -1,5 +1,5 @@
 # DDD Hello
-Este es el wiki de ddd-hello.
+Este es el wiki de DDD-hello.
 
 ## DDD
 - _Domain Drive Design_ es una estrategia de desarrollo que pone en primer lugar el modelado del dominio.
