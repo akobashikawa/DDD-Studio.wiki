@@ -22,3 +22,9 @@
     - Esto crea bastante inercia mental y dificulta hacer ensayos rápidos o plantear innovaciones.
   - Es fácil que el business logic esté desperdigado y repetido entre los controladores, los servicios y los modelos.
     - Eso hace difícil ubicar dónde hacer los cambios para la implementación de cierto comportamiento.
+
+## Alternativas
+- Front First Development
+  - Pone el desarrollo del frontend en primer lugar
+- Domain Drive Development
+  - Pone el modelado del dominio en primer lugar
