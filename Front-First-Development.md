@@ -21,3 +21,7 @@
 
 ## Contras
 - Requiere más disciplina para mantener las capas separadas y testables.
+
+## Alternativas
+- [Data Driven Development](Data Driven Development)
+- [Domain Driven Development](Home#DDD)
