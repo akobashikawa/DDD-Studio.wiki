@@ -18,7 +18,7 @@
 
 ## Contras
 - No es muy eficiente en el mundo real, cuando el escenario no es conocido o las reglas del negocio son complejas y variables.
-  - Para modificar una vista, es necesario modificar primero controladores, servicios, modelos y tablas.
+  - Para modificar una vista, es necesario modificar primero tablas, modelos, servicios y controladores.
     - Esto crea bastante inercia mental y dificulta hacer ensayos rápidos o plantear innovaciones.
   - Es fácil que el business logic esté desperdigado y repetido entre los controladores, los servicios y los modelos.
-    - Eso hace bastante difícil ubicar dónde hacer los cambios que produzcan cierto comportamiento.
+    - Eso hace bastante difícil ubicar dónde hacer los cambios que describan cierto comportamiento.
