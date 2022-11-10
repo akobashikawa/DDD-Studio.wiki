@@ -1,4 +1,3 @@
-# DDD Studio
 Este es el wiki de DDD-Studio.
 
 - [Domain Drive Design](Domain-Drive-Design) (DDD) es una estrategia de desarrollo que pone en primer lugar el modelado del dominio.
