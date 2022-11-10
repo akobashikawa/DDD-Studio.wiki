@@ -1,0 +1,7 @@
+- La idea es organizar el código de modo que el código costoso permanezca lo más estable posible y se usen adaptadores para permitirle actuar en diversos escenarios.
+- La capa de servicios implementa el business logic.
+- La capa de controladores comunica los servicios con el mundo web.
+- La capa de acceso a datos comunica los servicios con el storage.
+- Cada capa se puede probar de manera independiente, mockeando sus dependencias.
+  - El frontend se puede probar con un controlador mockeado que devuelva un json estático
+  - Un controlador se puede probar con servicios mockeados que devuelvan estructuras estáticas
