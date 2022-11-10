@@ -22,6 +22,7 @@
     - Esto crea bastante inercia mental y dificulta hacer ensayos rápidos o plantear innovaciones.
   - Es fácil que el business logic esté desperdigado y repetido entre los controladores, los servicios y los modelos.
     - Eso hace difícil ubicar dónde hacer los cambios para la implementación de cierto comportamiento.
+- Dificulta aplicar patrones como la inyección de dependencias 
 
 ## Alternativas
 - [Front First Development](Front-First-Development)
