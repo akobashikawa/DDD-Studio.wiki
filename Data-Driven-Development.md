@@ -6,12 +6,7 @@
 - Más adelante, para cada caso de uso, se empieza determinando primero el conjunto de tablas que permitan resolverlo.
   - Luego, se desarrollan los controladores necesarios para formar las vistas.
   - Finalmente, se implementan las vistas que requiere el caso.
-- MVC
-  - Los modelos son entidades que facilitan el acceso a las tablas.
-  - Los controladores clásicos organizan las entidades necesarias para publicar directamente las vistas.
-  - Los controladores REST, organizan las entidades necesarias para publicar un API que pueda ser consumido por aplicaciones web, como páginas SPA.
-  - Las vistas clásicas son generadas por los controladores y forman parte del servicio.
-  - Las vistas modernas consumen data del API REST y pueden estar alojadas en cualquier lugar, o ser parte de otras aplicaciones.
+- Usa [[MVC]], pero trata a los modelos como simples medios usados por los servicios para alcanzar la base de datos.
 
 ## Pros
 - La mayoría de desarrolladores conoce este esquema de trabajo y puede adaptarse a él.
