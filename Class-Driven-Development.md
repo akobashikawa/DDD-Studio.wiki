@@ -4,4 +4,4 @@
 - Puede resultar familiar para alguien entrenado en OOP.
 
 ## Contras
-- Es relativamente fácil introducir clases que no tienen una contraparte en el mundo real.
+- Es relativamente fácil introducir clases que no tienen una contraparte en el modelado del problema.
