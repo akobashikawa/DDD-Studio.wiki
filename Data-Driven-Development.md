@@ -1,9 +1,11 @@
 # ddd
 - ddd: Data Driven Development
 - Suele ser la estrategia comunmente enseñada para desarrollar web.
-- Prioriza el desarrollo de la base de datos necesaria para sustentar el desarrollo.
+- Prioriza el desarrollo de la base de datos necesaria para resolver el problema.
 - Es frecuente que el desarrollo inicie realizando el mantenimiento de las tablas involucradas.
-- Más adelante, para cada caso de uso, se empieza determinando primero el conjunto de tablas que permitan resolverlo. Luego, se desarrollan los controladores necesarios para formar las vistas. Y, finalmente, se implementan las vistas que requiere el caso.
+- Más adelante, para cada caso de uso, se empieza determinando primero el conjunto de tablas que permitan resolverlo.
+  - Luego, se desarrollan los controladores necesarios para formar las vistas.
+  - Finalmente, se implementan las vistas que requiere el caso.
 
 ## MVC en ddd
 - Los modelos son entidades que facilitan el acceso a las tablas.
@@ -24,9 +26,3 @@
     - Eso hace difícil ubicar dónde hacer los cambios para la implementación de cierto comportamiento.
 - Dificulta aplicar patrones como la inyección de dependencias.
 - Es relativamente fácil introducir entidades que no tienen contraparte en el modelado del problema.
-
-## Alternativas
-- [Front First Development](Front-First-Development)
-  - Pone el desarrollo del frontend en primer lugar
-- [Domain Drive Development](Home#DDD)
-  - Pone el modelado del dominio en primer lugar
