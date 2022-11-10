@@ -1,0 +1,6 @@
+- Los modelos son entidades que reflejan las entidades del modelado del problema.
+  - Pueden estar conectados a servicios de almacenamiento, con base de datos
+- Los controladores clásicos organizan las entidades necesarias para publicar directamente las vistas.
+- Los controladores REST, organizan las entidades necesarias para publicar un API que pueda ser consumido por aplicaciones web, como páginas SPA.
+- Las vistas clásicas son generadas por los controladores y forman parte del servicio.
+- Las vistas modernas consumen data del API REST y pueden estar alojadas en cualquier lugar, o ser parte de otras aplicaciones.
