@@ -3,6 +3,7 @@
 - Para prototipar rápido, se puede empezar por el frontend, y que cuando requiera datos use datos estáticos o hardcodeados.
 - Una vez que se valida el frontend, se puede proceder a implementar el backend.
 - En lugar de implementar el backend desde las tablas, con ddd, es posible implementarlo desde el controller, pasando luego a los servicios.
+  - Es util apoyarse en una [[Arquitectura-Hexagonal]] o similar
 
 ## Pros
 - Permite realizar más agilmente propuestas al usuario final. Si la propuesta es rechazada, solamente se descarta el trabajo en el frontend, ya que aún no se ha involucrado al backend.
